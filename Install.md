@@ -6,5 +6,5 @@
 1. Run `gulp inject` if necessary, injects import statements into head tag of `/app/index.html`
 1. Run `gulp test` , ouput located in `/test/reports/output.html`
 1. ignore local config changes using `git update-index --assume-unchanged server/config.json`
-1. Start node *normal*: `node server.js` *dev*: `nodemon server.js` *styling*: `gulp start`
+1. Start node *normal*: `node server.js` *dev*: `nodemon server.js`
 1. View in browser at http://localhost:3001
