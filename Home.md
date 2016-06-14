@@ -8,7 +8,7 @@
    + Admin export and email of resume
 + Requirements
    + Customer Database
-   + Resume Inut Form
+   + Resume Input Form
    + Resume Parser Service
    + Resume Exporter Service 
    + Templates 
