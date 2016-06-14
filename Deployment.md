@@ -1,13 +1,13 @@
-### Heroku 
-#### Web Deploy
-1. go to [Heroku](https://dashboard.heroku.com/)
+### heroku 
+#### web deploy
+1. go to [heroku](https://dashboard.heroku.com/)
 2. login in
 3. select app
 4. select deploy
 5. scroll to manual deploy and choose branch
 
 #### Command Line Deploy
-0. pre-requisite: install [Heroku toolbelt](https://devcenter.heroku.com/articles/heroku-command) 
+0. pre-requisite: install [heroku toolbelt](https://devcenter.heroku.com/articles/heroku-command) 
 1. `heroku login` 
 2. `git add . `
 3. `git commit -m "message"`
