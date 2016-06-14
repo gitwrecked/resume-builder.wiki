@@ -12,7 +12,7 @@
 2. `git add . `
 3. `git commit -m "message"`
 4. `heroku config:set MONGOLAB_URI="mongodb://<username>:<password>@ds011933.mlab.com:11933/gw_resume-builder"`
-5. `git push heroku branchName:master`
+5. `git push heroku branchName:master --force`
 6. `heroku open`
 7. `heroku logs`
 
