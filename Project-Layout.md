@@ -4,7 +4,7 @@
 ├── client #client code
 ├── server #server code
 ├── .gitignore #list of files to ignore in index
-├── bower.json #front end components (bootstrap,angular,font-awesome,etc.), download with `bower install`
+├── bower.json #front end components, download with `bower install`
 ├── .travis.yml #travis-ci config for builds
 ├── .bowerrc #configuration for bower, output directory
 ├── gulpfile.js #task manager, dev only
