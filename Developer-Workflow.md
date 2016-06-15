@@ -10,7 +10,7 @@
 1. open pull request to merge to `dev`
 1. ci automatically kicked off through `travis-ci`, wait for pass
 1. dev reviews & merges pr to `dev`, deletes branch
-1. `heroku` kicks deploys `dev` snapshot
+1. `heroku` deploys `dev` snapshot
 
 ### conflicts resolution
 1. ...
