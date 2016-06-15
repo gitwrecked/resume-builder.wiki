@@ -16,7 +16,7 @@
 + [x] Team details (name, brand)
 + [ ] Domain research and documentation (compiled list of resume rules/tips/dosAndDonts)
 + [ ] Fleshed out ui form
-+ [ ] Authenticated requests to app
++ [x] Authenticated requests to app
 + [ ] Parsing reg ex services
 + [ ] Resume building api
 + [ ] Resume editing api
@@ -26,8 +26,10 @@
 ### TODO: Groundwork
 + [x] Team details (name, brand)
 + [ ] Domain research and documentation (compiled list of resume rules/tips/dosAndDonts)
++ [ ] Unit tests for errythang
 
-### TODO: 1. Client Form submission
+### TODO: Client Form submission
++ [ ] password salt on register/login
 + [ ] style form area on ui for form upload
 + [ ] validation logic
 + [ ] application logic
