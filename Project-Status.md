@@ -1,13 +1,14 @@
 ### Initial workflow
+1. Client logs in/registers
 1. Client Form submission
-2. Data compiled into json object for transport
-3. authenticated, and sent to server controller
-4. Server app runs parser and builder services 
-5. Server app perists resume data to datastore
-6. Notification is sent to admin, email or app Notification
-7. Admin logs in, reviews proposed changes
-8. Admin exports to template, if Client does not specify template
-9. App service sends to client via email, could be manual
+1. Data compiled into json object for transport
+1. authenticated, and sent to server controller
+1. Server app runs parser and builder services 
+1. Server app perists resume data to datastore
+1. Notification is sent to admin, email or app Notification
+1. Admin logs in, reviews proposed changes
+1. Admin exports to template, if Client does not specify template
+1. App service sends to client via email, could be manual
 
 ### Milestones:
 + [x] git connectivity and workflow
