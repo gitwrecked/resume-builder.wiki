@@ -1,5 +1,5 @@
 1. Prerequisites global installs: `git, mongo, node, npm`
-1.`sudo npm install -g bower gulp nodemon karma jasmine`
+1.`sudo npm install -g bower gulp nodemon karma protractor`
 1. Clone or download: `https://github.com/gitwrecked/resume-builder.git`
 1. Install npm and bower modules: `npm install`
 1. Run `gulp`, view status in terminal for gulp tasks: `format, jshint, test`
