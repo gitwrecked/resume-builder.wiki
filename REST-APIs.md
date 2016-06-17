@@ -1,11 +1,16 @@
 ### Resume API
 **POST** `/resume/upload`  
-accepts resumeSchema  
+**Accepts** resumeSchema  
+**Response Type** application/json   
 ### Auth API
 **POST** `/auth/register`  
-accepts userSchema  
+**Accepts** userSchema  
+**Response Type** application/json
+  
 **POST** `/auth/login`  
-accepts userSchema  
+**Accepts** userSchema  
+**Response Type** application/json
 ### Message API
 **POST** `/message/save`  
-accepts messageSchema
+**Accepts** messageSchema  
+**Response Type** application/json
