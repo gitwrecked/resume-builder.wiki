@@ -4,9 +4,9 @@
 * Admin wireframe - new module structure(module/controller/routes/template(partials))
 * 
 
-Kevin: hash/salt passwords
-Arun: refactoring lol
-Matt: admin wireframe,
-Jay: unit tests, e2e tests, regex, user schema changes
-Ed: Form validation
-HB: Upload form, responsive 
++ Kevin: hash/salt passwords
++ Arun: refactoring lol
++ Matt: admin wireframe,
++ Jay: unit tests, e2e tests, regex, user schema changes
++ Ed: Form validation
++ HB: Upload form, responsive 
