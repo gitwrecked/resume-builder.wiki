@@ -12,5 +12,8 @@
 1. dev reviews & merges pr to `dev`, deletes branch
 1. `heroku` deploys `dev` snapshot
 
-### conflicts resolution
-1. ...
+### pull request guidelines
+1. ensure code has been formatted
+1. ensure test cases have been written for new logic/components
+1. ensure code is well commented for new logic/components
+1. deploy through heroku to check if anything broke
