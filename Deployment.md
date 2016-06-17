@@ -16,4 +16,4 @@
 6. `heroku open`
 7. `heroku logs`
 
-View app at `https://resume-builder5.herokuapp.com/`
+View app at [https://resume-builder5.herokuapp.com/](https://resume-builder5.herokuapp.com/)
