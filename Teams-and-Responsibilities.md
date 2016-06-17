@@ -1,10 +1,10 @@
 ## TASKS
-+ Kevin: hash/salt passwords
++ Kevin: hash/salt user passwords in user.model,
 + Arun: refactoring lol
-+ Matt: admin wireframe,
-+ Jay: unit tests, e2e tests, regex, user schema changes
-+ Ed: Form validation
-+ HB: Upload form, responsive 
++ Matt: admin page wireframe,
++ Jay: unit tests, e2e tests, regex, user schema changes,
++ Ed: form validation,
++ HB: upload form, responsive design, 
 
 ----
 
