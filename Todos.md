@@ -4,6 +4,7 @@
 * Admin wireframe - new module structure(module/controller/routes/template(partials))
 * 
 
+## TASKS
 + Kevin: hash/salt passwords
 + Arun: refactoring lol
 + Matt: admin wireframe,
