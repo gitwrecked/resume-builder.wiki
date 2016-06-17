@@ -7,7 +7,7 @@
 ## 2016-16-16
 Reviewed refactoring [PR](https://github.com/gitwrecked/resume-builder/pull/9)  
 Divided up responsibilities, documented in [Wiki](https://github.com/gitwrecked/resume-builder/wiki/Teams-and-Responsibilities)  
-Documented admin workflow:  
+Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Requirement-Specifications#admin-page-flow)  
 
 #### Action Items
 + [ ] Kevin to hash/salt user passwords in user.model 
