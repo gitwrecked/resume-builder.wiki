@@ -8,7 +8,7 @@ if any of yall want to explore and POCs or offer enhancements/optimizations, fee
 + [ ] refactoring lol
 
 #### Matt: 
-+ [ ] admin page wireframe, see **admin page flow** below, coordinate with jay for user schema changes 
++ [ ] admin page wireframe, see [admin page flow](#admin-page-flow) below, coordinate with jay for user schema changes 
 
 #### Ed: 
 + [ ] form validation for upload,register,login,contact. 
@@ -17,7 +17,7 @@ if any of yall want to explore and POCs or offer enhancements/optimizations, fee
 #### Jay: 
 + [ ] unit tests, e2e tests, 
 + [ ] regex, 
-+ [ ] user schema changes,
++ [ ] user schema changes,  
 
 #### HB: 
 + [ ] research and design resume schema, can work as a team
