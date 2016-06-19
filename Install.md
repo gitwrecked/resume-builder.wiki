@@ -6,3 +6,6 @@
 1. ignore local config changes using `git update-index --assume-unchanged server/config.json`
 1. Start node *normal*: `node server/server` *dev*: `nodemon server/server`
 1. View in browser at http://localhost:3001
+
+
+#### Troubleshooting
