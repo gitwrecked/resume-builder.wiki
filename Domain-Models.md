@@ -17,6 +17,24 @@
 }
 ```  
 
+#### Resume Profile
+```
+{ 
+    email: {
+        type: String,
+        required: true
+    },
+    name: {
+        type: String, 
+        required: true 
+    },
+    resume: { type: Resume },
+    edited: { type: Resume },
+    created_at: Date,
+    updated_at: Date
+}
+```
+
 #### Resume
 ```
 { 
