@@ -1,6 +1,6 @@
 ## 2016-06-20
 Review models  
-Assigned tasks to update the models  
+Assigned tasks to update [models](https://github.com/gitwrecked/resume-builder/wiki/Domain-Models)  
 Checkout [ngMaterial](https://material.angularjs.org/latest/)  
 
 #### Action Items
