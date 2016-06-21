@@ -7,6 +7,7 @@ Checkout [ngMaterial](https://material.angularjs.org/latest/)
 - [ ] Ed: auto-populate field data based on input 
 - [ ] Ed: domain model updates, resume, resume profile
 - [ ] Matt: domain model updates, user, roles
+- [ ] Kevin: review PR  
 
 ***
 
