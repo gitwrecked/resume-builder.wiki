@@ -1,12 +1,16 @@
-+ Resume tool for edit/proofread/format/styles/guidelines
-+ Primary Audience: IT professionals
-+ Timeframe: 1 Month (4 weeks)
-+ Use Cases:
+#### Purpose  
+>This project is more to help you all become better developers in general. Like I said before, the actual frameworks and languages we learn doesn't matter because that always changes. What you should get out of this project is learning how to pick up a language, read through the documentation, and start contributing to a project as quickly as possible. And at the end of it, you have another item to add to your portfolio which you can showcase and let employers know that you are passionate about coding. Showing that you have software projects outside of your day job is definitely something that can help get you hired for any job, and being able to rapidly pick up a project/framework and provide value will help you excel.
+-Arun
+
+Resume tool for edit/proofread/format/styles/guidelines  
+Primary Audience: IT professionals  
+Timeframe: 1 Month (4 weeks)  
+Use Cases:
    + Customer information Input Form, including template selection
    + Automated Processing (proofreading, parsing into domain objects, annotations)
    + Admin review form
-   + Admin export and email of resume
-+ Requirements
+   + Admin export and email of resume  
+Requirements
    + Customer Database
    + Resume Input Form
    + Resume Parser Service
