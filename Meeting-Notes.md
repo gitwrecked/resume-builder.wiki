@@ -1,6 +1,7 @@
 ## 2016-06-20
 Review models  
 Assigned tasks to update the models
+Checkout [ngMaterial](https://material.angularjs.org/latest/)  
 
 #### Action Items
 - [ ] Ed: auto-populate field data based on input 
