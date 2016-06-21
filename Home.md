@@ -29,9 +29,6 @@ Requirements
 1. Admin exports to template, if Client does not specify template
 1. App service sends to client via email, could be manual
 
-### Refactoring
-+ [ ] Divide up modules, currently all components in `resumebuilder.app`
-
 ### Milestones:
 + [x] git connectivity and workflow
 + [x] Wireframe (project framework)
