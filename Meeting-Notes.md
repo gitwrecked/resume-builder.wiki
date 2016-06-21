@@ -1,6 +1,11 @@
 ## 2016-06-20
+Review models  
+Assigned tasks to update the models
+
 #### Action Items
 - [ ] Ed: auto-populate field data based on input 
+- [ ] Ed: domain model updates, resume, resume profile
+- [ ] Matt: domain model updates, user, roles
 
 ***
 
