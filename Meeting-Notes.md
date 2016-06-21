@@ -1,10 +1,10 @@
-## Next meeting goes here
+## 2016-06-20
 #### Action Items
-- [ ] 
+- [ ] Ed: auto-populate field data based on input 
 
 ***
 
-## 2016-16-16
+## 2016-06-16
 Reviewed refactoring [PR](https://github.com/gitwrecked/resume-builder/pull/9)  
 Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Requirement-Specifications#admin-page-flow)  
 
