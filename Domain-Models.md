@@ -37,15 +37,41 @@
 
 #### Resume
 ```
-{ 
+{  
     email: {
         type: String,
         required: true
     },
     resume: String,
+    summary: String,
+    qualifications: { String },
+    experience: { type: Experience },
+    education: { type: Education },
     ver: Number,
     created_at: Date,
     updated_at: Date
+}
+```
+
+#### Education
+```
+{
+    degree : String,
+    gradDate: String/Date,
+    schoolName: String
+}
+```
+
+#### Experience
+```
+{
+    placeOfWork : String,
+    position/role: String,
+    toDate: String/Date,
+    fromDate: String/Date,
+    summary: String,
+    highlights: { String },
+    platform/technologies: { String }
 }
 ```
 
