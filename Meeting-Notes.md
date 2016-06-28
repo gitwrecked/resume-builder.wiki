@@ -5,7 +5,7 @@ Team status update
 
 #### Action Items  
 - [ ] Ed: review PR [C] **Due 2016-06-30**
-- [ ] TEAM: improve communication on bandwidth, status updates, problems, dependencies, etc. [C]
+- [ ] TEAM: improve communication on bandwidth, status updates, problems, etc. [C]
 
 ***
 
