@@ -5,7 +5,6 @@ Team status update
 
 #### Action Items  
 - [ ] Ed: review PR [C]
-- [ ]  
 
 ***
 
