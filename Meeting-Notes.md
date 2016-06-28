@@ -3,7 +3,7 @@
 ## 2016-06-27  
 Team status update
 
-#### Action Items
+#### Action Items  
 - [ ] Ed: review PR [C]
 - [ ]  
 
