@@ -4,7 +4,8 @@
 Team status update
 
 #### Action Items  
-- [ ] Ed: review PR [C]
+- [ ] Ed: review PR [C] **Due 2016-06-30**
+- [ ] TEAM: improve communication on bandwidth, status updates, problems, dependencies, etc. [C]
 
 ***
 
@@ -30,8 +31,8 @@ Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Re
 + [ ] Kevin to hash/salt user passwords in user.model [E]
 + [x] Arun: refactoring lol, look into material design, setup test framework [E]
 + [ ] Matt: admin page wireframe, see [Admin Page Flow](#admin-page-flow), coordinate with jay for user schema changes [C] 
-+ [x] Arun: form validation for upload,register,login,contact. [E]
-+ [x] Arun: Modal popup on login to route customer to available options [E]
++ [x] ~~Ed~~ Arun: form validation for upload,register,login,contact. [E]
++ [x] ~~Ed~~ Arun: Modal popup on login to route customer to available options [E]
 + [ ] Jay: unit tests, e2e tests, [C]
 + [ ] Jay: regex, [C]
 + [ ] Jay: Dashboard view in admin, [C]
