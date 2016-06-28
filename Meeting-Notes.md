@@ -34,6 +34,7 @@ Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Re
 + [x] Arun: Modal popup on login to route customer to available options [E]
 + [ ] Jay: unit tests, e2e tests, [C]
 + [ ] Jay: regex, [C]
++ [ ] Jay: Dashboard view in admin, [C]
 + [ ] Jay: user schema changes, [C]
 + [ ] HB: research and design resume schema, can work as a team [C]
 + [ ] HB: responsive design for upload, [E]
