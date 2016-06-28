@@ -1,10 +1,11 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`
 
 ## 2016-06-27  
-
+Team status update
 
 #### Action Items
-- [ ] 
+- [ ] Ed: review PR [C]
+- [ ]  
 
 ***
 
@@ -18,7 +19,7 @@ Checkout [ngMaterial](https://material.angularjs.org/latest/)
 - [ ] Ed: domain model updates, resume, resume profile [C]
 - [ ] Matt: domain model updates, user, roles [C]
 - [x] Kevin: review PR [D] 
-- [ ] HB: set your shit up [D]
+- [x] HB: set your shit up [D]
 
 ***
 
@@ -30,8 +31,8 @@ Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Re
 + [ ] Kevin to hash/salt user passwords in user.model [E]
 + [x] Arun: refactoring lol, look into material design, setup test framework [E]
 + [ ] Matt: admin page wireframe, see [Admin Page Flow](#admin-page-flow), coordinate with jay for user schema changes [C] 
-+ [ ] Ed: form validation for upload,register,login,contact. [E]
-+ [ ] Ed: Modal popup on login to route customer to available options [E]
++ [x] Arun: form validation for upload,register,login,contact. [E]
++ [x] Arun: Modal popup on login to route customer to available options [E]
 + [ ] Jay: unit tests, e2e tests, [C]
 + [ ] Jay: regex, [C]
 + [ ] Jay: user schema changes, [C]
