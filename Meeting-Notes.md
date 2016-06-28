@@ -1,5 +1,13 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`
 
+## 2016-06-27  
+
+
+#### Action Items
+- [ ] 
+
+***
+
 ## 2016-06-20
 Review models  
 Assigned tasks to update [models](https://github.com/gitwrecked/resume-builder/wiki/Domain-Models)  
