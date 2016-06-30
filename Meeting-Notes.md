@@ -1,1 +1,43 @@
-a
+>`[C]ritical Path, [E]nhancement, [D]ev`		
+		
+## 2016-06-27  		
+Team status update		
+		
+#### Action Items  		
+- [x] Ed: review PR [C] **Due 2016-06-29**		
+- [ ] TEAM: improve communication on bandwidth, status updates, problems, etc. [C]		
+		
+***		
+		
+## 2016-06-20		
+Review models  		
+Assigned tasks to update [models](https://github.com/gitwrecked/resume-builder/wiki/Domain-Models)  		
+Checkout [ngMaterial](https://material.angularjs.org/latest/)  		
+		
+#### Action Items		
+- [ ] Ed: auto-populate field data based on input [E]		
+- [ ] Ed: domain model updates, resume, resume profile [C]		
+- [ ] Matt: domain model updates, user, roles [C]		
+- [x] Kevin: review PR [D] 		
+- [x] HB: set your shit up [D]		
+		
+***		
+		
+## 2016-06-16		
+Reviewed refactoring [PR](https://github.com/gitwrecked/resume-builder/pull/9)  		
+Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Requirement-Specifications#admin-page-flow)  		
+		
+#### Action Items		
++ [ ] Kevin to hash/salt user passwords in user.model [E]		
++ [x] Arun: refactoring lol, look into material design, setup test framework [E]		
++ [ ] Matt: admin page wireframe, see [Admin Page Flow](#admin-page-flow), coordinate with jay for user schema changes [C] 		
++ [x] ~~Ed~~ Arun: form validation for upload,register,login,contact. [E]		
++ [x] ~~Ed~~ Arun: Modal popup on login to route customer to available options [E]		
++ [ ] Jay: unit tests, e2e tests, [C]		
++ [ ] Jay: regex, [C]		
++ [ ] Jay: Dashboard view in admin, [C]		
++ [ ] Jay: user schema changes, [C]		
++ [ ] HB: research and design resume schema, can work as a team [C]		
++ [ ] HB: responsive design for upload, [E]		
++ [ ] HB: poc can be modeled after [SonikPass TypeForm](https://sonikpass.com/), [E]		
++ [ ] HB: data should persist on browser close [E]		
