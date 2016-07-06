@@ -1,5 +1,15 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 		
+## 2016-07-05  
+Helped Kevin with mongo stuff
+Walkthrough of user model, hash with Kevin 
+		
+#### Action Items  		
+- [ ] Matt: to open PR (review by Jay), material upgrade, [C]
+- [ ] Kevin: password hashing [E] 
+- [ ] HB: status update? [D]
+- [ ] Jay: scrolling stuff [E]
+		
 ## 2016-06-27  		
 Team status update		
 		
@@ -16,7 +26,7 @@ Checkout [ngMaterial](https://material.angularjs.org/latest/)
 		
 #### Action Items		
 - [ ] Ed: auto-populate field data based on input [E]		
-- [ ] Ed: domain model updates, resume, resume profile [C]		
+- [x] Ed: domain model updates, resume, resume profile [C]		
 - [ ] Matt: domain model updates, user, roles [C]		
 - [x] Kevin: review PR [D] 		
 - [x] HB: set your shit up [D]		
@@ -37,7 +47,7 @@ Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Re
 + [ ] Jay: regex, [C]		
 + [ ] Jay: Dashboard view in admin, [C]		
 + [ ] Jay: user schema changes, [C]		
-+ [ ] HB: research and design resume schema, can work as a team [C]		
++ [x] ~~HB~~ Team: research and design resume schema, can work as a team [C]		
 + [ ] HB: responsive design for upload, [E]		
 + [ ] HB: poc can be modeled after [SonikPass TypeForm](https://sonikpass.com/), [E]		
 + [ ] HB: data should persist on browser close [E]		
