@@ -9,7 +9,8 @@ Walkthrough of user model, hash with Kevin
 - [ ] Kevin: password hashing [E] 
 - [ ] HB: status update? [D]
 - [ ] Jay: scrolling stuff [E]
-		
+- [ ]      Dashboard
+- [ ]      1 Afternoon figuring out junits		
 ***		
 			
 ## 2016-06-27  		
