@@ -10,6 +10,8 @@ Walkthrough of user model, hash with Kevin
 - [ ] HB: status update? [D]
 - [ ] Jay: scrolling stuff [E]
 		
+***		
+			
 ## 2016-06-27  		
 Team status update		
 		
