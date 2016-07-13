@@ -5,7 +5,7 @@ Helped Kevin with mongo stuff
 Walkthrough of user model, hash with Kevin 
 		
 #### Action Items  		
-- [ ] Matt: to open PR (review by Jay), material upgrade, [C]
+- [x] Matt: to open PR (review by Jay), material upgrade, [C]
 - [ ] Kevin: password hashing [E] 
 - [ ] HB: status update? [D]
 - [ ] Jay: Dashboard / scrolling stuff [E]
@@ -30,7 +30,7 @@ Checkout [ngMaterial](https://material.angularjs.org/latest/)
 #### Action Items		
 - [ ] Ed: auto-populate field data based on input [E]		
 - [x] Ed: domain model updates, resume, resume profile [C]		
-- [ ] Matt: domain model updates, user, roles [C]		
+- [x] Matt: domain model updates, user, roles [C]		
 - [x] Kevin: review PR [D] 		
 - [x] HB: set your shit up [D]		
 		
