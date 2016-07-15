@@ -1,16 +1,22 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 		
 ## 2016-07-14  
-Reprioritize work  
-	
+Design [admin ui discussion](https://github.com/gitwrecked/resume-builder/wiki/Admin-UI-Design)  
+Hack-a-thon on Sat 8:00 AM - Noon
+Reprioritize work   
+kevin: early sat, all sunday  
+me: any time  
+jay: early sat,   
+matt: ? 
+ 	
 #### Action Items  		
-- [ ] stuff
-
+- [ ] Jay: admin role check [C]
+- [ ] Kevin: 
 		
 ***		
 
 ## 2016-07-05  
-Helped Kevin with mongo stuff
+Helped Kevin with mongo stuff  
 Walkthrough of user model, hash with Kevin 
 		
 #### Action Items  		
@@ -52,7 +58,7 @@ Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Re
 #### Action Items		
 + [ ] Kevin to hash/salt user passwords in user.model [E]		
 + [x] Arun: refactoring lol, look into material design, setup test framework [E]		
-+ [ ] Matt: admin page wireframe, see [Admin Page Flow](#admin-page-flow), coordinate with jay for user schema changes [C] 		
++ [x] Matt: admin page wireframe, see [Admin Page Flow](#admin-page-flow), coordinate with jay for user schema changes [C] 		
 + [x] ~~Ed~~ Arun: form validation for upload,register,login,contact. [E]		
 + [x] ~~Ed~~ Arun: Modal popup on login to route customer to available options [E]		
 + [ ] Jay: unit tests, e2e tests, [C]		
