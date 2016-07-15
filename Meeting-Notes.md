@@ -1,5 +1,13 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 		
+## 2016-07-14  
+		
+#### Action Items  		
+- [ ] stuff
+
+		
+***		
+
 ## 2016-07-05  
 Helped Kevin with mongo stuff
 Walkthrough of user model, hash with Kevin 
