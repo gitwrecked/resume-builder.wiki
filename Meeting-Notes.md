@@ -1,7 +1,8 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 		
 ## 2016-07-14  
-		
+Reprioritize work  
+	
 #### Action Items  		
 - [ ] stuff
 
