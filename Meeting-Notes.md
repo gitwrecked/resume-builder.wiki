@@ -2,11 +2,18 @@
 
 ## 2016-07-16 Hack-a-thon on Sat 8:00 AM - Noon  
 Review Design [admin ui discussion](https://github.com/gitwrecked/resume-builder/wiki/Admin-UI-Design)  
-Hack stuff
+Hack stuff  
+admin dashboard with user email retrieval  
+started password hashing
 
 #### Action Items  		
 - [x] Matt: to wear Dora the Explorer ring from donut [C]  
-- [ ] 
+- [ ] HB: RB landing page [E]
+- [ ] ?: user dashboard [E]
+- [ ] : admin user resume(s) menu on admin dashboard [C]
+- [ ] : admin user resume screen [C]
+- [ ] kevin: user password hashing [C]
+- [ ] arun: work on inject config [D]
 		
 ***		
 		
