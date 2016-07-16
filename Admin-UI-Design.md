@@ -1,28 +1,27 @@
-Design wiki
+## Design wiki
 
-Resume builder services
--Resume metrics 
+### Resume builder services
+1. Resume metrics 
+2. service 2  
 
-adminPage Component
-List of users in DB  
+### adminPage Component
+> List of users in DB  
 
-uploadedResumes Components 
--->click will pull up resumes associated with user
+### uploadedResumes Components 
+> click will pull up resumes associated with user
 
-userResumes Component
-list of all of users resumes
--->click on resume will open specific resume in metrics view
+### userResumes Component
+> list of all of users resumes
+> click on resume will open specific resume in metrics view
 
-userResume Component
--->Displays views services, metrics, export
+### userResume Component
+> Displays views services, metrics, export  
 
-services Component accepts resume object 
+1. services Component accepts resume object   
+2. metrics Component accepts resume object  
+3. export Component accepts resume object 
 
-metrics Component accepts resume object 
+### messages Component 
+> for viewing messages  
 
-export Component accepts resume object 
-
-messages Component 
---> for viewing messages
-
--Add notification on nav bar(component) if user
+1. Add notification on nav bar(component) if user
