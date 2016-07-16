@@ -1,4 +1,14 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
+
+## 2016-07-16 Hack-a-thon on Sat 8:00 AM - Noon  
+Review Design [admin ui discussion](https://github.com/gitwrecked/resume-builder/wiki/Admin-UI-Design)  
+Hack stuff
+
+#### Action Items  		
+- [ ] Matt: to wear Dora the Explorer ring from donut [C]  
+- [ ] 
+		
+***		
 		
 ## 2016-07-14  
 Design [admin ui discussion](https://github.com/gitwrecked/resume-builder/wiki/Admin-UI-Design)  
