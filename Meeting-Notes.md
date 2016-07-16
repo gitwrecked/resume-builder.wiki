@@ -10,10 +10,11 @@ started password hashing
 - [x] Matt: to wear Dora the Explorer ring from donut [C]  
 - [ ] HB: RB landing page [E]
 - [ ] ?: user dashboard [E]
-- [ ] : admin user resume(s) menu on admin dashboard [C]
-- [ ] : admin user resume screen [C]
+- [ ] matt: admin user resume(s) menu on admin dashboard [C]
+- [ ] arun: admin user resume screen [C]
 - [ ] kevin: user password hashing [C]
 - [ ] arun: work on inject config [D]
+- [ ] matt: resume model updates [C]
 		
 ***		
 		
