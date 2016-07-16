@@ -5,7 +5,7 @@ Review Design [admin ui discussion](https://github.com/gitwrecked/resume-builder
 Hack stuff
 
 #### Action Items  		
-- [ ] Matt: to wear Dora the Explorer ring from donut [C]  
+- [x] Matt: to wear Dora the Explorer ring from donut [C]  
 - [ ] 
 		
 ***		
