@@ -12,7 +12,8 @@ started password hashing
 - [ ] ?: user dashboard [E]
 - [ ] matt: admin user resume(s) menu on admin dashboard [C]
 - [ ] arun: admin user resume screen [C]
-- [ ] kevin: user password hashing [C]
+- [x] kevin: server side user password hashing [C]
+- [ ] kevin: client side pwd hashing/protection [C]
 - [ ] arun: work on inject config [D]
 - [ ] matt: resume model updates [C]
 		
@@ -29,7 +30,6 @@ matt: ?
  	
 #### Action Items  		
 - [ ] Jay: admin role check [C]
-- [ ] Kevin: 
 		
 ***		
 
@@ -39,7 +39,7 @@ Walkthrough of user model, hash with Kevin
 		
 #### Action Items  		
 - [x] Matt: to open PR (review by Jay), material upgrade, [C]
-- [ ] Kevin: password hashing [E] 
+- [x] Kevin: password hashing [E] 
 - [ ] HB: status update? [D]
 - [ ] Jay: Dashboard / scrolling stuff [E]
 - [ ] Jay: 1 Afternoon figuring out junits  
@@ -74,7 +74,7 @@ Reviewed refactoring [PR](https://github.com/gitwrecked/resume-builder/pull/9)
 Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Requirement-Specifications#admin-page-flow)  		
 		
 #### Action Items		
-+ [ ] Kevin to hash/salt user passwords in user.model [E]		
++ [x] Kevin to hash/salt user passwords in user.model [E]		
 + [x] Arun: refactoring lol, look into material design, setup test framework [E]		
 + [x] Matt: admin page wireframe, see [Admin Page Flow](#admin-page-flow), coordinate with jay for user schema changes [C] 		
 + [x] ~~Ed~~ Arun: form validation for upload,register,login,contact. [E]		
