@@ -7,7 +7,7 @@ admin dashboard with user email retrieval
 started password hashing
 
 #### Action Items  		
-- [x] matt: to wear Dora the Explorer ring from donut [C]  
+- [x] matt: to wear `dora the explorer` ring from donut [C]  
 - [ ] hb: resume-builder landing page [E]
 - [ ] ?: user dashboard [E]
 - [ ] matt: admin user resume(s) menu on admin dashboard [C]
