@@ -77,7 +77,7 @@ documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Re
 #### Action Items		
 + [x] kevin to hash/salt user passwords in user.model [E]		
 + [x] arun: refactoring lol, look into material design, setup test framework [E]		
-+ [x] matt: admin page wireframe, see [admin page flow](#admin-page-flow), coordinate with jay for user schema changes [C] 		
++ [x] matt: admin page wireframe, see [admin page flow](#admin-page-flow), coordinate w/ jay for user schema [C] 		
 + [x] ~~Ed~~ arun: form validation for upload,register,login,contact. [E]		
 + [x] ~~ed~~ arun: modal popup on login to route customer to available options [E]		
 + [ ] jay: unit tests, e2e tests, [C]		
