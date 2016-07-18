@@ -1,8 +1,8 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 
 ## 2016-07-16 Hack-a-thon on Sat 8:00 AM - Noon  
-Review Design [admin ui discussion](https://github.com/gitwrecked/resume-builder/wiki/Admin-UI-Design)  
-Hack stuff  
+review design [admin ui discussion](https://github.com/gitwrecked/resume-builder/wiki/Admin-UI-Design)  
+hack stuff  
 admin dashboard with user email retrieval  
 started password hashing
 
@@ -21,9 +21,9 @@ started password hashing
 ***		
 		
 ## 2016-07-14  
-Design [admin ui discussion](https://github.com/gitwrecked/resume-builder/wiki/Admin-UI-Design)  
-Hack-a-thon on Sat 8:00 AM - Noon
-Reprioritize work   
+design [admin ui discussion](https://github.com/gitwrecked/resume-builder/wiki/Admin-UI-Design)  
+hack-a-thon on sat 8:00 AM - noon
+reprioritize work   
 kevin: early sat, all sunday  
 me: any time  
 jay: early sat,   
@@ -35,8 +35,8 @@ matt: ?
 ***		
 
 ## 2016-07-05  
-Helped Kevin with mongo stuff  
-Walkthrough of user model, hash with Kevin 
+helped kevin with mongo stuff  
+walkthrough of user model, hash with kevin 
 		
 #### Action Items  		
 - [x] matt: to open pr (review by jay), material upgrade, [C]
@@ -48,18 +48,18 @@ Walkthrough of user model, hash with Kevin
 ***		
 			
 ## 2016-06-27  		
-Team status update		
+team status update		
 		
 #### Action Items  		
 - [x] ed: review pull request [C] **due 2016-06-29**		
-- [ ] TEAM: improve communication on bandwidth, status updates, problems, etc. [C]		
+- [ ] team: improve communication on bandwidth, status updates, problems, etc. [C]		
 		
 ***		
 		
 ## 2016-06-20		
-Review models  		
-Assigned tasks to update [models](https://github.com/gitwrecked/resume-builder/wiki/Domain-Models)  		
-Checkout [ngMaterial](https://material.angularjs.org/latest/)  		
+review models  		
+assigned tasks to update [models](https://github.com/gitwrecked/resume-builder/wiki/Domain-Models)  		
+checkout [ngMaterial](https://material.angularjs.org/latest/)  		
 		
 #### Action Items		
 - [ ] ed: auto-populate field data based on input [E]		
@@ -71,8 +71,8 @@ Checkout [ngMaterial](https://material.angularjs.org/latest/)
 ***		
 		
 ## 2016-06-16		
-Reviewed refactoring [PR](https://github.com/gitwrecked/resume-builder/pull/9)  		
-Documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Requirement-Specifications#admin-page-flow)  		
+reviewed refactoring [pr](https://github.com/gitwrecked/resume-builder/pull/9)  		
+documented [admin workflow](https://github.com/gitwrecked/resume-builder/wiki/Requirement-Specifications#admin-page-flow)  		
 		
 #### Action Items		
 + [x] kevin to hash/salt user passwords in user.model [E]		
