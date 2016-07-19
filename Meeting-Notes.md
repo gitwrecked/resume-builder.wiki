@@ -1,5 +1,13 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 
+## 2016-07-18  
+r  
+
+#### Action Items  		
+- [ ] asd
+		
+***		
+		
 ## 2016-07-16 Hack-a-thon on Sat 8:00 AM - Noon  
 review design [admin ui discussion](https://github.com/gitwrecked/resume-builder/wiki/Admin-UI-Design)  
 hack stuff  
