@@ -1,10 +1,14 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 
 ## 2016-07-18  
-  
+review admin dashboard routing  
+dropped users in mongo for hashing  
+resume schema embedded docs    
 
 #### Action Items  		
-- [ ] jay & matt: unit tests  
+- [ ] jay & matt: unit tests [D]
+- [ ] ?: enforce email unique in mongo [E]
+ 
 	
 ***		
 		
