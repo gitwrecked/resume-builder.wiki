@@ -4,6 +4,7 @@
 review admin dashboard routing  
 dropped users in mongo for hashing  
 resume schema embedded docs    
+review [pr](https://github.com/gitwrecked/resume-builder/pull/22)  
 
 #### Action Items  		
 - [ ] jay & matt: unit tests [D]
