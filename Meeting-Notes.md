@@ -9,6 +9,7 @@ review [pr](https://github.com/gitwrecked/resume-builder/pull/22)
 #### Action Items  		
 - [ ] jay & matt: unit tests [D]
 - [ ] ?: enforce email unique in mongo [E]
+- [ ] arun: protect ui routes [C]
  
 	
 ***		
