@@ -1,11 +1,11 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 
 ## 2016-07-18  
-r  
+  
 
 #### Action Items  		
-- [ ] asd
-		
+- [ ] jay & matt: unit tests  
+	
 ***		
 		
 ## 2016-07-16 Hack-a-thon on Sat 8:00 AM - Noon  
