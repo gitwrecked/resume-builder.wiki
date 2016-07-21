@@ -1,5 +1,17 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 
+## 2016-07-20  
+review [pr](https://github.com/gitwrecked/resume-builder/pull/24)  
+discuss resume schema changes  
+client side authentication  
+authentication for sensitive services  
+
+#### Action Items  		
+- [ ] matt: review [pr](https://github.com/gitwrecked/resume-builder/pull/24) [C]  
+- [ ] ed: ui grid fixes [D]
+ 
+***		
+
 ## 2016-07-18  
 review admin dashboard routing  
 dropped users in mongo for hashing  
@@ -9,9 +21,8 @@ review [pr](https://github.com/gitwrecked/resume-builder/pull/22)
 #### Action Items  		
 - [ ] jay & matt: unit tests [D]
 - [ ] ?: enforce email unique in mongo [E]
-- [ ] arun: protect ui routes [C]
+- [x] arun: protect ui routes [C]
  
-	
 ***		
 		
 ## 2016-07-16 Hack-a-thon on Sat 8:00 AM - Noon  
