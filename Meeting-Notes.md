@@ -1,6 +1,6 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 
-## 2016-07-20  
+## 2016-07-24  
 move TODOs to Taiga.io  
 prioritize work for HB  
 
