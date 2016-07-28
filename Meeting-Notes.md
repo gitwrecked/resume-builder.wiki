@@ -1,6 +1,13 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 
 ## 2016-07-20  
+move TODOs to Taiga.io  
+prioritize work for HB  
+
+
+***
+
+## 2016-07-20  
 review [pr](https://github.com/gitwrecked/resume-builder/pull/24)  
 discuss resume schema changes  
 client side authentication  
