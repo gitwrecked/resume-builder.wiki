@@ -1,15 +1,15 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 
 ## 2016-08-03  
-react 
+react  
 angular 2.0  
-ember  
-.net 
+ember   
+.net  
 c#  
 asp.net 
-go lang 
+go lang  
 firebase  
-amazon uws
+amazon uws  
 
 ***
 
