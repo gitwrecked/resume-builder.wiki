@@ -6,10 +6,10 @@ angular 2.0
 ember   
 .net  
 c#  
-asp.net 
+asp.net  
 go lang  
 firebase  
-amazon uws  
+amazon ec2  
 
 ***
 
