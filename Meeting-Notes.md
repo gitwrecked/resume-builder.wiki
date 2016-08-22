@@ -1,5 +1,10 @@
 >`[C]ritical Path, [E]nhancement, [D]ev`		
 
+## 2016-08-20  
+asd  
+
+***
+
 ## 2016-08-03  
 react  
 angular 2.0  
